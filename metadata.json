@@ -1,0 +1,7 @@
+{
+  "name": "O Grinch no RH",
+  "description": "Uma plataforma sarcástica e ácida sobre o mundo corporativo, RH, Cultura e UX, com um diagnóstico por IA do próprio Grinch.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
